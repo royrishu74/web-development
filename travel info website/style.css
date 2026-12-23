@@ -1,0 +1,10 @@
+body { font-family: Verdana, sans-serif; line-height: 1.6; max-width: 700px;
+       margin: 0 auto; padding: 20px; background: #eef6f5; color: #1f2d2d; }
+h1 { margin: 0; padding: 30px 20px; background: #0b5563; color: #fff;
+     text-align: center; border-radius: 8px; }
+h2 { color: #0b5563; border-bottom: 3px solid #7fb8a4; }
+h3 { text-align: center; }
+ul { background: #fff; padding: 15px 15px 15px 40px; border-radius: 8px; }
+li:hover { color: #0b5563; font-weight: bold; }
+hr { border: none; border-top: 1px solid #b7d3cc; margin: 25px 0; }
+mark { background: #ffe58a; }
